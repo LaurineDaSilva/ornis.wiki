@@ -1,6 +1,26 @@
 # Competitors
 
-## Europe 
+## Birds of the World 
+
+### [Merlin Bird Id](https://merlin.allaboutbirds.org/)
+
+- Made by the Cornell Lab of Ornithology - Cornell is part of the Ivy League.
+- free 
+- + 1 million downloads
+- 4.9 * / 29 700 reviews
+- Latest update in February 2023 as of the 9th of March 2023
+
+Content:
+
+- Bird Id Wizard: three question about the bird being identified (size, colours, behaviour)
+- + 10 000 species. Download region packs
+- Sound ID
+- Photo identification 
+- Keep list of birds encountered
+- List of birds near you: search filter with time of the year, location and most likely
+- Explore birds : pictures, description, sounds, range maps
+
+## Birds of Europe 
 
 ### [Smart Bird Id (France and Europe)](https://apps.apple.com/fr/app/smart-bird-id-europe/id1437744799)
 
