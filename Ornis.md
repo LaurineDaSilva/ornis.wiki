@@ -1,4 +1,4 @@
-# Ornis
+# What is _Ornis_?
 
 _Ornis_ is an application that allows you to identify the birds you encounter on your walks. Then, learn more about their habits and behaviour! 
 
