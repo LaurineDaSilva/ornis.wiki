@@ -12,7 +12,7 @@
 - Ornithologists
 - Bird protection societies
 - Ornis app administrators
-- Ornis dev
+- Ornis app developers
 
 ## 3 profiles
 
