@@ -2,7 +2,7 @@
 
 - the ability of identifying a bird by its aspect and its location. Maybe even by its sound or its picture.
 - keeping a journal of the birds a user encounters and of their location.
-- sharing birds encounter through a map system to facilitate bird counting.
+- sharing birds encounters through a map system to facilitate bird counting.
 - anticipating future trips in order to see specific species.
 
 # Solution
