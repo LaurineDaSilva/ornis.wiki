@@ -12,7 +12,7 @@
 
 Content:
 
-- Bird Id Wizard: three question about the bird being identified (size, colours, behaviour)
+- Bird Id Wizard: three simple questions about the bird being identified (size, colours, behaviour)
 - 10 000 species. Download region packs
 - Sound ID
 - Photo identification 
