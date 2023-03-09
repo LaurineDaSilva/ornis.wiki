@@ -19,7 +19,7 @@ This approach will also make i18n easier if needed. For instance we will have on
 
 This error means the client's request cannot be completed because the client lacks valid authentication credentials for the requested resource.
 
-In the Skills service, we'll handle this error with an error message and a link redirecting to the Authentication service and a link redirecting to the homepage.
+We'll handle this error with an error message and a link redirecting to the Authentication service and a link redirecting to the homepage.
 
 
 ## Error 403 - Forbidden
