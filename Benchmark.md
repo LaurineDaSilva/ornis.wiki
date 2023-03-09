@@ -6,7 +6,7 @@
 
 - Made by the Cornell Lab of Ornithology - Cornell is part of the Ivy League.
 - free 
-- + 1 million downloads
+- 1 million downloads
 - 4.9 * / 29 700 reviews
 - Latest update in February 2023 as of the 9th of March 2023
 
