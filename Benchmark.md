@@ -20,6 +20,12 @@ Content:
 - List of birds near you: search filter with time of the year, location and most likely
 - Explore birds : pictures, description, sounds, range maps
 
+### eBird and BirdNet, also by the Cornell Lab of Ornithology
+
+eBird allows user to register birds encountered and send data to eBird database.
+
+BirdNet uses AI and neural networks to train computers to identify more than 3000 bird species. Users can use the app to identify birds singing from their microphone; then data and observation is sent to the Cornell Lab of Ornithology for research purpose.
+
 ## Birds of Europe 
 
 ### [Smart Bird Id (France and Europe)](https://apps.apple.com/fr/app/smart-bird-id-europe/id1437744799)
