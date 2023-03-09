@@ -31,15 +31,6 @@ Free version:
 - Works offline
 - Made by an ornithologist
 
-Pro version: 
-
-- No adds
-- Save your identified birds + pictures, videos and audio files in the cloud
-- Create lists of memorable birds
-- Create a bird observation profile and share it with the community
-- Define bird alerts
-- Unlock international birds
-
 
 ### [Ornithopedia Europe app](https://play.google.com/store/apps/details?id=org.ornithopedia.Europe)
 
