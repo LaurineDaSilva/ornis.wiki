@@ -13,7 +13,7 @@
 Content:
 
 - Bird Id Wizard: three question about the bird being identified (size, colours, behaviour)
-- + 10 000 species. Download region packs
+- 10 000 species. Download region packs
 - Sound ID
 - Photo identification 
 - Keep list of birds encountered
@@ -55,7 +55,7 @@ Free version:
 ### [Ornithopedia Europe app](https://play.google.com/store/apps/details?id=org.ornithopedia.Europe)
 
 - free
-- +100 000 downloads
+- 100 000 downloads
 - 3.7 * / 842 reviews
 - Latest update in March 2019
 
