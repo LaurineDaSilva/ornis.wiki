@@ -8,7 +8,7 @@ Ornis's colour scheme is inspired by the kingfisher, a colourful bird species fo
 
 ## Symbolism
 
-This bird's colours are also relevant to Ornis because:
+Kingfisher's colours are also relevant to Ornis because:
 
 - Green represents environmental consciousness
 
@@ -20,6 +20,6 @@ Therefore they help convey emotions I want to convey with Ornis too. This app sh
 
 ## Adaptation of the kingfisher's colour scheme
 
-I might make this graphic charter evolve to three main colours, a green, a mix between this yellow and orange, and a mix between these two blue.
+I might make this graphic charter evolve into three main colours, a green, a mix between this yellow and orange, and a mix between these two blue.
 
 Colour theory must also be applied for the choice of colours to have an harmonious colour scheme, pleasing to the eye.
