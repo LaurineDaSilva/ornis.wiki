@@ -1,6 +1,6 @@
 # Kingfisher colour scheme
 
-Inspired by the kingfisher, a colourful bird species found in Ile-de-France, here is Ornis's colour scheme:
+Ornis's colour scheme is inspired by the kingfisher, a colourful bird species found in Ile-de-France:
 
 ![kingfisher-bird-by-schemecolor](https://user-images.githubusercontent.com/107263089/224267747-c7711c5e-2637-4fac-9e05-c5a404e47296.png)
 
@@ -15,3 +15,5 @@ This bird's colours are also relevant to Ornis because:
 - Blue and green are associated with nature
 
 Therefore they help convey emotions I want to convey with Ornis too. This app should be associated with fun and with nature, because it is supposed to be used leisurely, on walks or when hiking for instance, and it relates to fauna awareness, respect and protection.
+
+I might make this graphic charter evolve to three main colours, a green, a mix between this yellow and orange, and a mix between these two blue.
