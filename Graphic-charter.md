@@ -12,6 +12,6 @@ This bird's colours are also relevant to Ornis because:
 
 - Yellow and orange are joyful, cheerful, optimistic colours
 
-- Green and blue are associated with nature
+- Blue and green are associated with nature
 
 Therefore they help convey emotions I want to convey with Ornis too. This app should be associated with fun and with nature, because it is supposed to be used leisurely, on walks or when hiking for instance, and it relates to fauna awareness, respect and protection.
