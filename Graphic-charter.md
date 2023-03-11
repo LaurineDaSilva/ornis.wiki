@@ -87,7 +87,7 @@ Also the pop colours of the kingfisher correspond better to the public I want to
 
 # The font choice
 
-## Thought process in the choice of font
+## Thought process in the font choice
 
 ### Font accessibility
 
