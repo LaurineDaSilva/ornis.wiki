@@ -2,6 +2,12 @@
 
 Ornis's colour scheme is inspired by the kingfisher, a colourful bird species found in Ile-de-France:
 
+From the larger palette underneath, I got this simpler palette using [mycolor.space](https://mycolor.space/):
+
+![inspired-from-kingfisher-green](https://user-images.githubusercontent.com/107263089/224476756-177b3484-866c-4769-a269-4372d51b724c.jpg)
+
+This was the former palette:
+
 ![kingfisher-bird-by-schemecolor](https://user-images.githubusercontent.com/107263089/224267747-c7711c5e-2637-4fac-9e05-c5a404e47296.png)
 
 [Find various shades on schemecolor.com](https://www.schemecolor.com/kingfisher-bird.php)
