@@ -10,6 +10,8 @@ From the larger palette underneath, I got this simpler palette using [mycolor.sp
 
 The teal, turquoise and orange of kingfishers remain, with more harmony than the former palette. 
 
+The cream colour will not be used for the background, I'll use white instead.
+
 ## Colour scheme accessibility
 
 ### Colourblindness test
@@ -19,7 +21,9 @@ Using [Adobe Color](https://color.adobe.com), I tested this palette for accessib
 
 ![kingfisher-simulateur-daltonisme](https://user-images.githubusercontent.com/107263089/224478672-47de407f-98ba-4226-a446-0880104b1e55.jpg)
 
-Because the website asked for 5 different colours to create a palette, I put white as a last colour. This is the reason there is a flag for colour conflict, between the white and the cream colours. However white is not actually part of my colour palette ; hence, there is no conflict relating to colourblindness in Ornis's colour scheme.
+Because the website asked for 5 different colours to create a palette, I put white as a last colour. This is the reason there is a flag for colour conflict, between the white and the cream colours. 
+
+With the tests I realized white would be a better choice than cream for my colour palette so cream will not be used.
 
 ### Contrast tests:
 
@@ -52,6 +56,8 @@ Because the website asked for 5 different colours to create a palette, I put whi
 ![turquoise-teal-contrast02](https://user-images.githubusercontent.com/107263089/224479656-916cf278-42bf-4e88-a380-dc2d3d1819e1.jpg)
 
 - Orange vs turquoise tests fail in both ways, these two colours should not be associated.
+
+These tests made me realise a cream background undermined how popping the colours were and gave an old school look, almost paper-like, to the app. This is not the look that would appeal to the app's users. Therefore I am not going to use it for the background, I'll use white itsead. It will provide sharper contrast and a more current look.
 
 ## Thought process in the creation of this colour scheme
 
