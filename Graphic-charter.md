@@ -1,4 +1,4 @@
-# Kingfisher colour scheme
+# Kingfisher-inspired colour scheme
 
 ## Current palette
 
@@ -42,3 +42,15 @@ Colour theory must also be applied for the choice of colours to have an harmonio
 I had thought of creating a palette with green tones mainly, as they are associated with environment and nature, but this is the colour scheme of an already existing bird identification app ([Merlin Bird ID](https://github.com/LaurineDaSilva/ornis/wiki/Benchmark#merlin-bird-id)). 
 
 Also the pop colours of the kingfisher correspond better to the public I want to target with this app and with the purpose of this app.
+
+# The font choice
+
+## Thought process in the choice of font
+
+### Accessibility
+
+To make Ornis accessible to people with dyslexia, I looked into accessible fonts.
+
+Some fonts, such as [OpenDyslexic](https://opendyslexic.org/), have been conceived especially for this purpose. However, they are pretty unusual and do not correspond to current general preferences in fonts and design in general. 
+
+Other fonts provide a good compromise between accessibility and design trends. From this [article](https://dyslexiahelp.umich.edu/sites/default/files/good_fonts_for_dyslexia_study.pdf), Helvetica, Courier, Arial, Verdana and CMU are good fonts for people with dyslexia.
