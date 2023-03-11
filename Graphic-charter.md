@@ -15,7 +15,7 @@ The teal, turquoise and orange of kingfishers remain, with more harmony than the
 
 ### Symbolism
 
-Kingfisher's colours are also relevant to Ornis because:
+Kingfisher's colours are relevant to Ornis because:
 
 - Green represents environmental consciousness
 
