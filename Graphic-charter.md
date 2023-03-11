@@ -1,6 +1,6 @@
 # Kingfisher colour scheme
 
-### Current palette
+## Current palette
 
 Ornis's colour scheme is inspired by the kingfisher, a colourful bird species found in Ile-de-France:
 
@@ -11,9 +11,9 @@ From the larger palette underneath, I got this simpler palette using [mycolor.sp
 The teal, turquoise and orange of kingfishers remain, with more harmony than the former palette. 
 
 
-# Thought process in the creation of this colour scheme
+## Thought process in the creation of this colour scheme
 
-## Symbolism
+### Symbolism
 
 Kingfisher's colours are also relevant to Ornis because:
 
@@ -25,7 +25,7 @@ Kingfisher's colours are also relevant to Ornis because:
 
 Therefore they help convey emotions I want to convey with Ornis too. This app should be associated with fun and with nature, because it is supposed to be used leisurely, on walks or when hiking for instance, and it relates to fauna awareness, respect and protection.
 
-## Former palette
+### Former palette
 
 This was the former palette:
 
@@ -37,7 +37,7 @@ I might make this graphic charter evolve into three main colours, a green, a mix
 
 Colour theory must also be applied for the choice of colours to have an harmonious colour scheme, pleasing to the eye.
 
-## Creating a distinctive user interface
+### Creating a distinctive user interface
 
 I had thought of creating a palette with green tones mainly, as they are associated with environment and nature, but this is the colour scheme of an already existing bird identification app ([Merlin Bird ID](https://github.com/LaurineDaSilva/ornis/wiki/Benchmark#merlin-bird-id)). 
 
