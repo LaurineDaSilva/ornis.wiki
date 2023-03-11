@@ -10,6 +10,28 @@ From the larger palette underneath, I got this simpler palette using [mycolor.sp
 
 The teal, turquoise and orange of kingfishers remain, with more harmony than the former palette. 
 
+### Colour scheme accessibility
+
+Using [Adobe Color](https://color.adobe.com), I tested this palette for accessibility. This is the result of the simulation of the different types of colourblindness:
+
+
+![kingfisher-simulateur-daltonisme](https://user-images.githubusercontent.com/107263089/224478672-47de407f-98ba-4226-a446-0880104b1e55.jpg)
+
+Because the website asked for 5 different colours to create a palette, I put white as a last colour. This is the reason there is a flag for colour conflict, between the white and the cream colours. However white is not actually part of my colour palette ; hence, there is no conflict relating to colourblindness in Ornis's colour scheme.
+
+Contrast tests:
+
+- For a cream background with teal text: [passes]
+
+![teal-cream-contrast](https://user-images.githubusercontent.com/107263089/224478930-5aab631d-1276-4a50-923e-6ab06a4dca20.png)
+
+- For a cream background with turquoise text: [fails]
+
+![turquoise-cream-contrast](https://user-images.githubusercontent.com/107263089/224479051-c36249d0-8a4f-4513-9b47-890645fcd9ef.jpg)
+
+- For a cream background with orange text: [fails]
+
+![orange-cream-contrast](https://user-images.githubusercontent.com/107263089/224479162-1a0db695-f649-4e30-a5ef-8cfd6e653a76.jpg)
 
 ## Thought process in the creation of this colour scheme
 
@@ -47,7 +69,7 @@ Also the pop colours of the kingfisher correspond better to the public I want to
 
 ## Thought process in the choice of font
 
-### Accessibility
+### Font accessibility
 
 To make Ornis accessible to people with dyslexia, I looked into accessible fonts.
 
