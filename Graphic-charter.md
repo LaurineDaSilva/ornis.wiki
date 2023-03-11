@@ -43,6 +43,14 @@ Because the website asked for 5 different colours to create a palette, I put whi
 
 ![orange-teal-contrast02](https://user-images.githubusercontent.com/107263089/224479483-a80865e8-2fea-41bf-9392-693d6256de4a.jpg)
 
+- For a teal background with turquoise text: [passes partially]
+
+![turquoise-teal-contrast01](https://user-images.githubusercontent.com/107263089/224479636-af70abf4-ca19-488f-8a17-d5659ade97c5.jpg)
+
+- For a turquoise background with teal text: [passes partially]
+
+![turquoise-teal-contrast02](https://user-images.githubusercontent.com/107263089/224479656-916cf278-42bf-4e88-a380-dc2d3d1819e1.jpg)
+
 ## Thought process in the creation of this colour scheme
 
 ### Symbolism
