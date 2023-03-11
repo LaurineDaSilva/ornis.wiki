@@ -10,7 +10,9 @@ From the larger palette underneath, I got this simpler palette using [mycolor.sp
 
 The teal, turquoise and orange of kingfishers remain, with more harmony than the former palette. 
 
-### Colour scheme accessibility
+## Colour scheme accessibility
+
+### Colourblindness test
 
 Using [Adobe Color](https://color.adobe.com), I tested this palette for accessibility. This is the result of the simulation of the different types of colourblindness:
 
@@ -19,7 +21,7 @@ Using [Adobe Color](https://color.adobe.com), I tested this palette for accessib
 
 Because the website asked for 5 different colours to create a palette, I put white as a last colour. This is the reason there is a flag for colour conflict, between the white and the cream colours. However white is not actually part of my colour palette ; hence, there is no conflict relating to colourblindness in Ornis's colour scheme.
 
-Contrast tests:
+### Contrast tests:
 
 - For a cream background with teal text: [passes]
 
@@ -32,6 +34,10 @@ Contrast tests:
 - For a cream background with orange text: [fails]
 
 ![orange-cream-contrast](https://user-images.githubusercontent.com/107263089/224479162-1a0db695-f649-4e30-a5ef-8cfd6e653a76.jpg)
+
+- For an orange background with teal text: [passes partially]
+
+![orange-teal-contrast01](https://user-images.githubusercontent.com/107263089/224479414-3d73d83e-39c6-4687-923f-e1a7cc6b38d0.jpg)
 
 ## Thought process in the creation of this colour scheme
 
