@@ -23,7 +23,7 @@ Using [Adobe Color](https://color.adobe.com), I tested this palette for accessib
 
 Because the website asked for 5 different colours to create a palette, I put white as a last colour. This is the reason there is a flag for colour conflict, between the white and the cream colours. 
 
-With the tests I realized white would be a better choice than cream for my colour palette so cream will not be used.
+With the tests I realized white would be a better choice than cream for my colour palette so cream will not be used. Hence, there will be no colour conflict.
 
 ### Contrast tests:
 
