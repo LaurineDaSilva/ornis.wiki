@@ -51,6 +51,8 @@ Because the website asked for 5 different colours to create a palette, I put whi
 
 ![turquoise-teal-contrast02](https://user-images.githubusercontent.com/107263089/224479656-916cf278-42bf-4e88-a380-dc2d3d1819e1.jpg)
 
+- Orange vs turquoise tests fail in both ways, these two colours should not be associated.
+
 ## Thought process in the creation of this colour scheme
 
 ### Symbolism
