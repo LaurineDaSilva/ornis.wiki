@@ -39,6 +39,10 @@ Because the website asked for 5 different colours to create a palette, I put whi
 
 ![orange-teal-contrast01](https://user-images.githubusercontent.com/107263089/224479414-3d73d83e-39c6-4687-923f-e1a7cc6b38d0.jpg)
 
+- For a teal background with orange text: [passes partially]
+
+![orange-teal-contrast02](https://user-images.githubusercontent.com/107263089/224479483-a80865e8-2fea-41bf-9392-693d6256de4a.jpg)
+
 ## Thought process in the creation of this colour scheme
 
 ### Symbolism
