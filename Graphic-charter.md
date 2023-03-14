@@ -4,6 +4,11 @@
 
 Ornis's colour scheme is inspired by the kingfisher, a colourful bird species found in Ile-de-France:
 
+Teal: #2D5958
+Turquoise: #00C9CA
+White: #FFFFFF
+Orange: #FF864A
+
 From the larger palette underneath, I got this simpler palette using [mycolor.space](https://mycolor.space/):
 
 ![inspired-from-kingfisher-green](https://user-images.githubusercontent.com/107263089/224476756-177b3484-866c-4769-a269-4372d51b724c.jpg)
