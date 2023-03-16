@@ -1,4 +1,4 @@
-## Alice Rocheleau
+# Alice Rocheleau
 
 27 years old - Hiking enthusiast - Curious
 
@@ -16,7 +16,7 @@ Alice likes to go on hikes with her friends, to have picnics in the city's parks
 - Navigation on the app must be fluid for her to use it
 - She does not install intrusive apps (apps that collect too much data)
 
-## Martin Hargrave
+# Martin Hargrave
 
 42 years old - Father of two - Works a lot
 
@@ -34,7 +34,7 @@ Martin often takes his young kids on bike trips for the afternoon and plays with
 - he wouldn't use an ugly app
 - if the data is inaccurate
 
-## Samuel Perron
+# Samuel Perron
 
 68 years old - Retired - LPO volunteer
 
@@ -53,7 +53,7 @@ Samuel has been fascinated with birds from a young age. He loves painting them a
 - If the authentication process is difficult Samuel won't use the app.
 - Samuel already has a strong knowledge of birds, if the app doesn't allow him to dig deeper he will uninstall it.
 
-## Claudia Liberek
+# Claudia Liberek
 
 42 years old - app admin
 
