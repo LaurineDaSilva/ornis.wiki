@@ -4,6 +4,12 @@
 
 Made by the Cornell Lab of Ornithology, used by eBird.
 
+I got the key to the eBird API. It allows me to find bird species codes ever registered in a region (for France, for instance), and then, using the bird species code, I can get these bird species's taxonomy (their common name, their scientific name and many more pieces of information).
+
+The problem is that the bird species registered in France include birds that do not normally live in France or in Europe, such as emeus, ostriches and many other species. My hypothesis is that birds from zoos may have been registered. 
+
+I am looking for a way to better target birds from a specific region with this API, but I might need to find an API better suited to the needs of my application.
+
 # [Avibase](https://avibase.bsc-eoc.org/avibase.jsp?lang=EN)
 
 # [Nuthatch API](https://nuthatch.lastelm.software/)
