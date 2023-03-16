@@ -1,10 +1,38 @@
 # Kanban
 
-Kanban is an agile Lean workflow management method that helps organizations manage and improve work systems. Originating from manufacturing, it later became a territory claimed by Agile software development teams.
+Kanban is an agile Lean workflow management method that helps organizations manage and improve work systems. Originating from manufacturing (Toyota in the 1950s), it later became a territory claimed by Agile software development teams.
 
+The Japanese word “kanban” means “visual board” or a “sign”.
 
+## Lean Principles
 
-# Management tools
+Lean manufacturing's core purpose is minimizing waste activities without sacrificing productivity. The main goal is to create more value for the customer without generating more costs.
+
+## The Kanban Method
+
+In the 21st century, Kanban started being applied in other sectors, such as IT and software development. The Kanban method was first defined in 2007.
+
+### The Kanban Board 
+
+Kanban works with a Kanban board with three basic columns: "requested", "in progress" and "done". When constructed, managed, and functioning correctly, it serves as a real-time information repository, highlighting bottlenecks within the system and anything else that might interrupt smooth working practices.
+
+### Kanban Principles
+
+|Change Management Principles |Service Delivery Principles|
+|-----------------------------|---------------------------|
+|Start With What You Do Now |Focus on Customer’s Needs and Expectations|
+|Agree to Pursue Incremental, Evolutionary Change |Manage the Work, Not the Workers|
+|Encourage Acts of Leadership at All Levels|Regularly Review the Network of Services|
+
+Also:
+
+- Visualize the workflow
+- Limit Work in Progress -> There must be a WIP limit. For this project the WIP limit is 3. I acknowledge that sometimes switching tasks may improve my productivity, however if a task stays in progress for too long I need to address the reason it is so. Am I blocked by the complexity of the task and do I need help? Am I postponing this task for any other reason? Is this task actually a bonus instead of a need? Any way, having a WIP limit helps me see this type of issue and address it.
+- Manage flow
+- Make process policies explicit
+- Feedback loops
+
+# Management Tools
 
 ## Git
 Git is a decentralized version control system. I use it on this project for the following reasons:
