@@ -1,6 +1,6 @@
 # Ornis
 
-_Ornis_ is an application that allows you to identify the birds you encounter on your walks. Then, learn more about their habits and behaviour! 
+_Ornis_ is an application that allows you to identify the birds you encounter on your walks in France. Then, learn more about their habits and behaviour! 
 
 Want to see more birds? Use _Ornis_'s map system to know the general location of the bird species you hope to see and plan your next trip accordingly.
 
