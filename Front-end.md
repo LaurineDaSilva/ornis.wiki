@@ -10,41 +10,9 @@ Indeed, we will have a specific JSON file in which we will find all our labels. 
 
 This approach will also make i18n easier if needed. For instance we will have one JSON file per supported language, which would help for the traduction of the app depending on the user's browser if we publish the app in several languages.
 
+# Vue.js
 
-# Error Handling
-
-
-## Error 401 - Unauthorized
-
-
-This error means the client's request cannot be completed because the client lacks valid authentication credentials for the requested resource.
-
-We'll handle this error with an error message and a link redirecting to the Authentication service and a link redirecting to the homepage.
-
-
-## Error 403 - Forbidden
-
-
-This error means that the server understands the request but refuses to authorize it. Re-authenticating doesn't solve the issue. 
-
-We'll handle this error with an error message and a link redirecting to the homepage.
-
-
-## Error 404 - Not Found
-
-
-This error means the server cannot find the requested resource. 
-
-We'll handle this error with an error message and a link redirecting to the homepage.
-
-
-## Error 500 - Internal Server Error
-
-
-This error means that the server encountered an unexpected issue and cannot fulfill the request.
-
-We'll handle this error with an error message and a link redirecting to the homepage.
-
+Vue.js is a JavaScript open-source framework to build user interfaces and SPAs. It focuses on declarative rendering and component composition.
 
 # Axios
 
@@ -116,6 +84,60 @@ You implement a plugin by doing:
 `})`
 
 We use plugins to extract functionalities from the main code. For instance, the configuration of Axios.
+
+# Prettier and ESLint
+
+## Prettier
+
+Prettier is a code formatter. Code is formatted on save.
+
+## ESLint
+
+ESLint is a tool to analyse JavaScript code and identify errors.
+
+For the Ornis project, I configured ESLint following the Airbnb style guide, which is known to be strict. I adapted its rules to make it compatible with my Prettier configuration.
+
+By default, ESLint can fix code errors automatically. I disabled this option and made the linter run on each `npm run dev`. Hence, each time I start my app in dev mode, the linter analyzes my code and returns the problems with my code. I then have to fix these errors manually. It helps me learn to write better code and learn best practices. It also helps me to get training in error solving.
+
+Some interesting errors I found with ESLint: 
+- by default my editor was in CRLF. It means that on each line return, there was a carriage return: an invisible character was present. There is not this issue with LF. By default Git replaces LF with CRLF so I had to configure Git too.
+- there is an attribute order in Vue, v-bind attribute must be before class attribute.
+- Vue components cannot have a single word as a name.
+
+# Error Handling
+
+
+## Error 401 - Unauthorized
+
+
+This error means the client's request cannot be completed because the client lacks valid authentication credentials for the requested resource.
+
+We'll handle this error with an error message and a link redirecting to the Authentication service and a link redirecting to the homepage.
+
+
+## Error 403 - Forbidden
+
+
+This error means that the server understands the request but refuses to authorize it. Re-authenticating doesn't solve the issue. 
+
+We'll handle this error with an error message and a link redirecting to the homepage.
+
+
+## Error 404 - Not Found
+
+
+This error means the server cannot find the requested resource. 
+
+We'll handle this error with an error message and a link redirecting to the homepage.
+
+
+## Error 500 - Internal Server Error
+
+
+This error means that the server encountered an unexpected issue and cannot fulfill the request.
+
+We'll handle this error with an error message and a link redirecting to the homepage.
+
 
 
 
