@@ -1,8 +1,20 @@
-###  _Application Programming Interface_ (API)
+#  _Application Programming Interface_ (API)
 
 It is a software intermediary that allows two applications to communicate with each other.
 
-###  _REpresentational Programming Interface_ (Rest API)
+## Basic definition
+
+APIs are a set of definitions and protocols through which two softwares will interact without human invervention. They are abstractions defined by an interface description and its behaviour.
+
+- Application stands for any service a developer or another application wants to interact with.
+
+- Programming is a computer function to which a developer gives instructions and that will interact with the app in our place, to get data automatically at certain times for instance.
+
+- Interface is the entry point through which it is possible to interact with the app.
+
+APIs can stand as an interface between a database and an app.
+
+#  _REpresentational Programming Interface_ (Rest API)
 
 It is a software architecture that imposes conditions on how an API should work. It works on the client-server relation.
 
