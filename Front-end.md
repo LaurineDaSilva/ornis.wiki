@@ -101,7 +101,7 @@ By default, ESLint can fix code errors automatically. I disabled this option and
 
 Some interesting errors I found with ESLint: 
 - by default my editor was in CRLF. It means that on each line return, there was a carriage return: an invisible character was present. There is not this issue with LF. By default Git replaces LF with CRLF so I had to configure Git too.
-- there is an attribute order in Vue, v-bind attribute must be before class attribute.
+- there is an attribute order in Vue's best practices, v-bind attribute must be before class attribute. It makes sense because what we want to see as developers is the logic. It's better if it is one of the first thing we read.
 - Vue components cannot have a single word as a name.
 
 # Error Handling
