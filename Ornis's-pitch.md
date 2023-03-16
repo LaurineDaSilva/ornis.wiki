@@ -29,3 +29,7 @@
 
 - a system of all public accounts and of authorized accounts for ornithologists and bird protection societies. The authorized accounts would imply administrative work to check the user's credentials.
 - a limited precision of the map location system to avoid threatening birds. Maybe a more precise location system for authorized accounts.
+
+# Geographical scope
+
+France
