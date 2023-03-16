@@ -1,5 +1,9 @@
 # Kanban
 
+Kanban is an agile Lean workflow management method that helps organizations manage and improve work systems. Originating from manufacturing, it later became a territory claimed by Agile software development teams.
+
+
+
 # Management tools
 
 ## Git
