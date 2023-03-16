@@ -4,7 +4,7 @@ It is a software intermediary that allows two applications to communicate with e
 
 ## Basic definition
 
-APIs are a set of definitions and protocols through which two softwares will interact without human invervention. They are abstractions defined by an interface description and its behaviour.
+APIs are a set of definitions and protocols through which two softwares will interact without human invervention. They are abstractions defined by an interface's description and its behaviour.
 
 - Application stands for any service a developer or another application wants to interact with.
 
