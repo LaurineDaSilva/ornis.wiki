@@ -55,10 +55,18 @@ Samuel has been fascinated with birds from a young age. He loves painting them a
 
 # Claudia Liberek
 
-42 years old - app admin
+42 years old - App admin - 
 
 ### Biography
 
+Claudia is the application administrator on her free time. 
+
 ### Motivations
 
+- Handle the app easily
+- Being able to process account types
+
 ### Break points
+
+- She's mostly going to handle the app from her computer, it needs to work well there
+- The app should not be too much work to maintain
