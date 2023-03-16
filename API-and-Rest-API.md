@@ -21,6 +21,8 @@ It is a software architecture that imposes conditions on how an API should work.
 REST API uses the HTTP protocol = The client asks for a resource with the GET method and the server sends a response.
 This response can be in severals formats such as XML, HTML, YAML, JSON....
 
+Read the API documentation to see available formats. You might need to specify the key and value that are necessary to your request. For instance, the eBird API offers several formats for birds taxonomy. You can obtain a response in CSV or in JSON. CSV is the default. To change the response format, `fmt=json` must be specified in the request.
+
 # JSON
 The JSON format has become the most used format because it is a lightweight data-interchange format.
 
