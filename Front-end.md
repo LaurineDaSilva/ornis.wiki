@@ -58,7 +58,7 @@ Vite allows developer to set aliases.
 For instance:
 `alias: {'@': fileURLToPath(new URL('./src', import.meta.url)),},`
 
-It provides an absolute path from src to whichever file, instead of a relative path from whichever file upwards the working tree. This system allows us to move the file without changing the imports.
+This alias provides an absolute path from src to whichever file, instead of a relative path from whichever file upwards the working tree. This system allows us to move the file without changing the imports.
 
 
 ## Setting up environment variables with Vite
