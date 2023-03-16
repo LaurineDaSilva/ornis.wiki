@@ -36,6 +36,10 @@ Also:
 - **Make process policies explicit**
 - **Feedback loops**
 
+## Why Kanban and not another project management method?
+
+Kanban is the agile method that is the most adapted to a solo project. Its board system allows me to keep track of the tasks completed and yet to fulfill and of my workflow.
+
 # Management Tools
 
 ## Git
