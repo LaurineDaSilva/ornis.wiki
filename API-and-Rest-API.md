@@ -23,6 +23,10 @@ This response can be in severals formats such as XML, HTML, YAML, JSON....
 
 Read the API documentation to see available formats. You might need to specify the key and value that are necessary to obtain the data in the format you need. For instance, the eBird API offers several formats for birds taxonomy. You can obtain a response in CSV or in JSON. CSV is the default. To change the response format, `fmt=json` must be specified in the request.
 
+## Using an external RESTful API in a Java program
+
+In the Service layer, a RestTemplate object must be instanciated. It must be marked with the @Autowired annotation, which allows dependency injections. Find more info [here](https://hens.medium.com/how-to-consume-an-external-api-using-java-spring-boot-and-gradle-8c3d42d2565b).
+
 # JSON
 The JSON format has become the most used format because it is a lightweight data-interchange format.
 
