@@ -55,7 +55,7 @@ Samuel has been fascinated with birds from a young age. He loves painting them a
 
 # Claudia Liberek
 
-42 years old - App admin - 
+42 years old - App admin 
 
 ### Biography
 
