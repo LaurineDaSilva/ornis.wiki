@@ -16,6 +16,10 @@ In the 21st century, Kanban started being applied in other sectors, such as IT a
 
 Kanban works with a Kanban board with three basic columns: "requested", "in progress" and "done". When constructed, managed, and functioning correctly, it serves as a real-time information repository, highlighting bottlenecks within the system and anything else that might interrupt smooth working practices.
 
+### Kanban Cards
+
+For this project Kanban cards are written in the form of User Stories if related to app features and not to documentation. I use the GIVEN/WHEN/THEN approach, which gives criteria for User Acceptance Tests.
+
 ### Kanban Principles
 
 |Change Management Principles |Service Delivery Principles|
@@ -26,11 +30,11 @@ Kanban works with a Kanban board with three basic columns: "requested", "in prog
 
 Also:
 
-- Visualize the workflow
-- Limit Work in Progress -> There must be a WIP limit. **For this project the WIP limit is 3**. I acknowledge that sometimes switching tasks may improve my productivity, however if a task stays in progress for too long I need to address the reason it is so. Am I blocked by the complexity of the task and do I need help? Am I postponing this task for any other reason? Is this task actually a bonus instead of a need? Any way, having a WIP limit helps me see this type of issue and address it.
-- Manage flow
-- Make process policies explicit
-- Feedback loops
+- **Visualize the workflow**
+- **Limit Work in Progress** -> There must be a WIP limit. **For this project the WIP limit is 3**. I acknowledge that sometimes switching tasks may improve my productivity, however if a task stays in progress for too long I need to address the reason it is so. Am I blocked by the complexity of the task and do I need help? Am I postponing this task for any other reason? Is this task actually a bonus instead of a need? Any way, having a WIP limit helps me see this type of issue and address it.
+- **Manage flow**
+- **Make process policies explicit**
+- **Feedback loops**
 
 # Management Tools
 
