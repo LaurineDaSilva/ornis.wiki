@@ -68,5 +68,5 @@ Claudia is the application administrator on her free time.
 
 ### Break points
 
-- She's mostly going to handle the app from her computer, it needs to work well there
+- She's mostly going to handle the app from her computer, it needs to work well on this device
 - The app should not be too much work to maintain
