@@ -27,7 +27,7 @@ Kanban works with a Kanban board with three basic columns: "requested", "in prog
 Also:
 
 - Visualize the workflow
-- Limit Work in Progress -> There must be a WIP limit. For this project the WIP limit is 3. I acknowledge that sometimes switching tasks may improve my productivity, however if a task stays in progress for too long I need to address the reason it is so. Am I blocked by the complexity of the task and do I need help? Am I postponing this task for any other reason? Is this task actually a bonus instead of a need? Any way, having a WIP limit helps me see this type of issue and address it.
+- Limit Work in Progress -> There must be a WIP limit. **For this project the WIP limit is 3**. I acknowledge that sometimes switching tasks may improve my productivity, however if a task stays in progress for too long I need to address the reason it is so. Am I blocked by the complexity of the task and do I need help? Am I postponing this task for any other reason? Is this task actually a bonus instead of a need? Any way, having a WIP limit helps me see this type of issue and address it.
 - Manage flow
 - Make process policies explicit
 - Feedback loops
