@@ -14,6 +14,31 @@ This approach will also make i18n easier if needed. For instance we will have on
 
 Vue.js is a JavaScript open-source framework to build user interfaces and SPAs. It focuses on declarative rendering and component composition.
 
+# npm
+
+npm is a package manager for JavaScript in a Node.js runtime environment.
+
+The available commands you can run in a project using npm are stored in the project's package.json, in the "script" object.
+Developer can create and add their own npm commands.
+
+## `npm install` vs `npm ci` (npm clean install)
+
+`npm ci` is is an in-place replacement for npm install with two major differences:
+
+- It does a clean install: if the `node_modules` folder exists, npm deletes it and installs a fresh one.
+- It checks for consistency: if `package-lock.json` doesn’t exist or if it doesn’t match the contents of `package.json`, npm stops with an error.
+Think of `npm ci` as a stricter version of `npm install`, one that doesn’t accept inconsistencies of any kind (it would have flagged the mistake I made earlier).
+
+`npm ci` is similar to `npm install`, except it's meant to be used in automated environments such as test platforms, continuous integration, and deployment -- or any situation where you want to make sure you're doing a clean install of your dependencies.
+
+ The main differences between using `npm install` and `npm ci` are:
+
+- The project must have an existing `package-lock.json` or `npm-shrinkwrap.json`
+- If dependencies in the package lock do not match those in `package.json`, npm ci will exit with an error, instead of updating the package lock.
+- `npm ci` can only install entire projects at a time: individual dependencies cannot be added with this command.
+- If a `node_modules` is already present, it will be automatically removed before `npm ci` begins its install.
+- It will never write to `package.json` or any of the package-locks: installs are essentially frozen.
+
 # Axios
 
 
@@ -104,7 +129,7 @@ Prettier is a code formatter. Code is formatted on save.
 
 ESLint is a tool to analyse JavaScript code and identify errors.
 
-For the Ornis project, I configured ESLint following the Airbnb style guide, which is known to be strict. I adapted its rules to make it compatible with my Prettier configuration.
+For the Ornis project, I configured ESLint following the Vue3 recommandations and the Airbnb style guide, which is known to be strict. I adapted its rules to make it compatible with my Prettier configuration.
 
 By default, ESLint can fix code errors automatically. I disabled this option and made the linter run on each `npm run dev`. Hence, each time I start my app in dev mode, the linter analyzes my code and returns the problems with my code. I then have to fix these errors manually. It helps me learn to write better code and learn best practices. It also helps me to get training in error solving.
 
