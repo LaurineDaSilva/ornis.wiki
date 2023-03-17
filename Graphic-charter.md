@@ -8,7 +8,7 @@ Teal: #2D5958
 
 Turquoise: #00C9CA
 
-White: #FFFFFF
+Cream: #F1F1E6
 
 Orange: #FF864A
 
@@ -16,9 +16,17 @@ From the larger palette underneath, I got this simpler palette using [mycolor.sp
 
 ![inspired-from-kingfisher-green](https://user-images.githubusercontent.com/107263089/224476756-177b3484-866c-4769-a269-4372d51b724c.jpg)
 
-The teal, turquoise and orange of kingfishers remain, with more harmony than the former palette. 
+The teal, turquoise and orange of kingfishers remain, with more harmony than the former palette. I'll use a variant of the cream colour for the background, or white.
 
-The cream colour will not be used for the background, I'll use white instead.
+### Palette colour variants
+
+![teal-variants](https://user-images.githubusercontent.com/107263089/225875745-12cc2b92-968f-410f-9180-417e6571f812.jpg)
+
+![orange-variants](https://user-images.githubusercontent.com/107263089/225875773-371d3c9d-03af-46c1-8469-8cbe1bac2c61.jpg)
+
+![turquoise-variants](https://user-images.githubusercontent.com/107263089/225875787-792c24a9-12cb-4f27-bfa2-41ad279c69e3.jpg)
+
+![cream-variants](https://user-images.githubusercontent.com/107263089/225875820-10358566-0784-407c-8858-eef926bada1f.jpg)
 
 ## Colour scheme accessibility
 
