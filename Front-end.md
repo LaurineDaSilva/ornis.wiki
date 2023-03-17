@@ -18,7 +18,7 @@ Vue.js is a JavaScript open-source framework to build user interfaces and SPAs. 
 
 npm is a package manager for JavaScript in a Node.js runtime environment.
 
-The available commands you can run in a project using npm are stored in the project's package.json, in the "script" object.
+The available commands you can run in a project using npm are stored in the project's `package.json`, in the "script" object.
 Developer can create and add their own npm commands.
 
 ## `npm install` vs `npm ci` (npm clean install)
