@@ -2,11 +2,13 @@
 
 - No app dedicated to bird identification in France only
 - best known identification apps are not those about birds, there is room for more
+- providing an observation journal
 
 # Weaknesses
 
 - Need to rely on external API, its terms of access could change anytime
-- Existing apps include incredible ones, with sound indentification using microphone, picture ID using camera; they are made in collaboration with ornithologists
+- Existing apps include ones with sound indentification using microphone, picture ID using camera. However these two elements depend on the quality of the user's smartphone and I cannot make the sound ID of these apps work with my personal phone.
+- Existing birding apps include some made in collaboration with ornithologists
 
 # Opportunities
 
