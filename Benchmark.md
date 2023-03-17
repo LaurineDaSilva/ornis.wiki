@@ -76,3 +76,22 @@ Content:
 Recurrent problem written in reviews:
 
 - the bird pictures quality
+
+# French bird-related websites
+
+## [faune-france.org](https://www.faune-france.org/)
+
+- About all animals, not birds only.
+- Mixes info about animal species, petitions, announcements on the front page
+- Interesting map about animal observations in real time
+- Austere interface though
+
+## [ornitho.fr](http://www.ornitho.fr/)
+
+- Soon to be shut down, replaced by faune-france.org
+
+## [lpo.fr](https://www.lpo.fr)
+
+- Official website of the Ligue de Protection des Oiseaux, the biggest and most well-know bird protection society in France
+- Great informational content about birds
+- Includes information about birds, activism content, shop
