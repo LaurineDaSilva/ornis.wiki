@@ -84,7 +84,6 @@ Recurrent problem written in reviews:
 - About all animals, not birds only.
 - Mixes info about animal species, petitions, announcements on the front page
 - Interesting map about animal observations in real time
-- Austere interface though
 
 ## [ornitho.fr](http://www.ornitho.fr/)
 
