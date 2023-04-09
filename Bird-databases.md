@@ -22,4 +22,4 @@ To find bird sounds.
 
 # [Birdlife](http://www.datazone.birdlife.org/species/requestdis)
 
-Distribution data (digitized maps) compiled by BirdLife International and Handbook of the Birds of the World for the world’s birds. Not all of the world's birds are included because we omit sensitive species plus the Liverpool Pigeon.
+Distribution data (digitized maps) compiled by BirdLife International and Handbook of the Birds of the World for the world’s birds. Not all of the world's birds are included because they omit sensitive species plus the Liverpool Pigeon.
