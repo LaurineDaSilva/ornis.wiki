@@ -23,3 +23,7 @@ To find bird sounds.
 # [Birdlife](http://www.datazone.birdlife.org/species/requestdis)
 
 Distribution data (digitized maps) compiled by BirdLife International and Handbook of the Birds of the World for the world’s birds. Not all of the world's birds are included because they omit sensitive species plus the Liverpool Pigeon.
+
+# [Roboflow Bird Detection API](https://blog.roboflow.com/bird-detection-api/)
+
+API to identify some bird species from a picture.
