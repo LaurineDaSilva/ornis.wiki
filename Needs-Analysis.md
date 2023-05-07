@@ -14,4 +14,4 @@
 |----------------|-------------------|------------------|
 |Vernacular name | TEXT              | required, alphanum, length [1, 100], unique for a given bird|
 |Scientific name | TEXT              | required, alphanum, length [1, 100], unique for a given bird|
-|Image           | TEXT              | required, alphanum, length [1, 255], unique for a given bird| 
+|Image URL       | TEXT              | required, alphanum, length [1, 255], unique for a given bird| 
