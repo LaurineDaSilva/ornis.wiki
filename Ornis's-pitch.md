@@ -24,7 +24,7 @@
 
 - application created with the intent of protecting animals and their habitat in mind. The map system may be a risk to birds if the location given is too precise.
 - for the same reason, the vulnerability of certain species, such as threatened or rare species, should be taken into account.
-- sexual dimosphism: differences of size and plumage colours between males and females of a same specie may hinder the search feature.
+- sexual dimosphism: differences of size and plumage colours between males and females of a same species may hinder the search feature.
 
  ## Possible solution
 
