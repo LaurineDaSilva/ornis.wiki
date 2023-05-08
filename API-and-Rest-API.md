@@ -46,6 +46,6 @@ JSON is built on two data structures:
 *  array
 *  boolean
 
-# Accessing an external API with Java Spring Boot (Maven)
+# Consuming an external API with Java Spring Boot (Maven)
 
 * Example with [Gradle](https://hens.medium.com/how-to-consume-an-external-api-using-java-spring-boot-and-gradle-8c3d42d2565b) but it works with Maven too.
