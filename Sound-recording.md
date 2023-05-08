@@ -1,5 +1,7 @@
 A theme to explore to allow users to record bird sounds and to add the tracks to their observation journal.
+
 Maybe even go further and compare sounds recorded to sounds from xeno-canto or other.
+
 -> Sound recognition?
 
 # Arduino
