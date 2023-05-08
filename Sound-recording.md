@@ -4,7 +4,7 @@ Maybe even go further and compare sounds recorded to sounds from xeno-canto or o
 
 -> Sound recognition?
 
-# Arduino
+## Arduino
 
 * How to use [Arduino microphones](https://www.circuitbasics.com/how-to-use-microphones-on-the-arduino/)
 
@@ -16,11 +16,13 @@ Questions:
 
 (In terms of learning, it would allow me to get experience in [Internet of things](https://en.wikipedia.org/wiki/Internet_of_things) but which user needs would justify it?)
 
-# Raspberry Pi
+## Raspberry Pi
 
-# JavaScript / VueJS
+* [How to record audio with the Raspberry Pi](https://www.circuitbasics.com/how-to-record-audio-with-the-raspberry-pi/)
 
-## Native JavaScript
+## JavaScript / VueJS
+
+### Native JavaScript
 
 * [MediaDevices](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices)
 
