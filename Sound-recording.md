@@ -6,6 +6,16 @@ Maybe even go further and compare sounds recorded to sounds from xeno-canto or o
 
 # Arduino
 
+* How to use [Arduino microphones](https://www.circuitbasics.com/how-to-use-microphones-on-the-arduino/)
+
+Questions:
+- What do I do with the captured sound afterwards?
+- How do I access the recorded sounds from a web app?
+- Can I obtain data from Arduino with browser?
+- My app will be mainly used from a smartphone, what is the added value of using a connected object compared to using the smartphone directly?
+
+(In terms of learning, it would allow me to get experience in [Internet of things](https://en.wikipedia.org/wiki/Internet_of_things) but which user needs would justify it?
+
 # Raspberry Pi
 
 # JavaScript / VueJS
