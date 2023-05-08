@@ -11,7 +11,7 @@ Maybe even go further and compare sounds recorded to sounds from xeno-canto or o
 Questions:
 - What do I do with the captured sound afterwards?
 - How do I access the recorded sounds from a web app?
-- Can I obtain data from Arduino with browser?
+- Can I obtain data from Arduino with the browser?
 - My app will be mainly used from a smartphone, what is the added value of using a connected object compared to using the smartphone directly?
 
 (In terms of learning, it would allow me to get experience in [Internet of things](https://en.wikipedia.org/wiki/Internet_of_things) but which user needs would justify it?
