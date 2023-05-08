@@ -14,7 +14,7 @@ Questions:
 - Can I obtain data from Arduino with the browser?
 - My app will be mainly used from a smartphone, what is the added value of using a connected object compared to using the smartphone directly?
 
-(In terms of learning, it would allow me to get experience in [Internet of things](https://en.wikipedia.org/wiki/Internet_of_things) but which user needs would justify it?)
+(In terms of learning, it would allow me to get experience in [Internet of things](https://en.wikipedia.org/wiki/Internet_of_things) but would any user need justify it?)
 
 ## Raspberry Pi
 
