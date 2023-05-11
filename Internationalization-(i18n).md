@@ -39,7 +39,7 @@ What is the best solution to store them?
 In a database, changing the fetch depending on the user's language (as taken from their browser or their preferences)?
 In a mix of database and i18n front-end component?
 
-## The impact of this choice
+## The impact of this decision
 
 It is a priority to define _Ornis_'s i18n strategy because it will impact the creation of the database as well as the front-end and back-end code. Whose responisibility will it be to get the translations, front-end or back-end? Does the data contained need to be protected, as keeping it in the front-end will expose it? Will the front-end or the back-end be in charge of displaying the list alphabetically?
 
