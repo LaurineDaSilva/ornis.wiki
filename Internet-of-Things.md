@@ -10,9 +10,9 @@ It is possible to program notes into an Arduino. This would require a good quali
 
 ### Sources to get inspiration from
 
-- [Bird ton sound generator article](https://circuitspedia.com/birds-tone-sound-generator-circuit-using-arduino/)
+- [Bird tone sound generator article](https://circuitspedia.com/birds-tone-sound-generator-circuit-using-arduino/)
 
-- [Bird ton sound generator video](https://www.youtube.com/watch?v=2HX4siLG4Qo)
+- [Bird tone sound generator video](https://www.youtube.com/watch?v=2HX4siLG4Qo)
 
 ## Analyzing bird sounds with Arduino
 
