@@ -44,3 +44,11 @@ In a mix of database and i18n front-end component?
 It is a priority to define _Ornis_'s i18n strategy because it will impact the creation of the database as well as the front-end and back-end code. Whose responsibility will it be to get the translations, the front-end or the back-end? Does the data contained need to be protected, as keeping it in the front-end will expose it? Will the front-end or the back-end be in charge of displaying the list alphabetically?
 
 The question of internationalization impacts the app's **architecture** and makes me put into practice the **DRY** principle as well as the **separation of responsibilities** principle.
+
+## The final choice: Keep It Simple, Stupid! -> Scientific names in the database and vernacular names in a JSON
+
+The KISS principle motivates the final choice, which is to have the birds' scientific names in the database and their vernacular names in different languages stored in JSON files.
+
+Indeed, it would be simpler to have the i18n plugin deal with the translation of the vernacular names.
+Also, displaying the birds list alphabetically would depend on the target language. Using the i18n plugin would be easier than doing it in the back, because in the back it would require to have different endpoints depending on the language.
+Finally, birds' vernacular names are not a type of data that needs protection, so there would be no security issue.
