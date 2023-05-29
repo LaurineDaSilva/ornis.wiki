@@ -12,8 +12,8 @@
 
 ## Zoning
 
-![bird-focus-zoning](https://github.com/LaurineDaSilva/ornis/assets/107263089/10a3e5e9-8af1-41f6-9aea-dc5f48b425a6)
+![bird-focus-zoning](https://github.com/LaurineDaSilva/ornis/assets/107263089/65d082a6-e788-4045-bdee-319736fd29b5)
 
 ## Wireframe
 
-![bird-focus-wireframe](https://github.com/LaurineDaSilva/ornis/assets/107263089/9f19d083-e841-4a70-99c1-d4610d31d63c)
+![bird-focus-wireframe](https://github.com/LaurineDaSilva/ornis/assets/107263089/87d3f438-804a-428f-b656-97f8ebe63223)
